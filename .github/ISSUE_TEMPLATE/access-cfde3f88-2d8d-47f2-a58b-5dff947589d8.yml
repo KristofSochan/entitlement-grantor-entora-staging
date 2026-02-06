@@ -1,0 +1,31 @@
+name: Request access to chess-engine
+description: Paid access request for chess-engine.
+title: "Access request: chess-engine"
+labels: ["access-request"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <!-- entitlement_id: cfde3f88-2d8d-47f2-a58b-5dff947589d8 -->
+        You are requesting paid access to **chess-engine**.
+        After submitting this issue, you will receive a payment link.
+
+  - type: dropdown
+    id: entitlement_id
+    attributes:
+      label: Entitlement ID
+      description: This is selected automatically. Do not change it.
+      options:
+        - cfde3f88-2d8d-47f2-a58b-5dff947589d8
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: Your email (optional)
+      description: We'll only use this if we need to contact you about the request.
+      placeholder: you@example.com
+    validations:
+      required: false
